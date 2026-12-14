@@ -1,0 +1,117 @@
+name: 附耳 · 十二律吕复跑
+run-name: 附耳 · ${{ inputs.full && '全表复跑' || '标准复跑' }} · ${{ github.ref_name }}
+
+"on":
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 另跑二十卷全部 99 个道码入口（耗时较长）
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: 逐卷核账、道码复算与五版对读
+    runs-on: ubuntu-24.04
+    timeout-minutes: ${{ inputs.full && 300 || 30 }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      LC_ALL: C.UTF-8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: 核对文件指纹、二十卷总账和核账反例
+        working-directory: 十二律吕dao
+        run: |
+          out="$RUNNER_TEMP/receipts"
+          mkdir -p "$out"
+          echo "OUT=$out" >> "$GITHUB_ENV"
+          echo "WANGTIAN_ROOT=$RUNNER_TEMP/望天" >> "$GITHUB_ENV"
+          sha256sum -c 验例/*校验.sha256 > "$out/sha256.txt"
+          ./逐术复跑.sh --查表 | tee "$out/index.txt"
+          ./逐卷核账.sh | tee "$out/ledger.txt"
+          diff -u 验例/逐卷核账回单.txt "$out/ledger.txt"
+          ./验例/核账反例.sh | tee "$out/negative.txt"
+          diff -u 验例/核账反例回单.txt "$out/negative.txt"
+          {
+            echo "### 附耳 · $GITHUB_SHA"
+            echo "文件指纹 $(wc -l < "$out/sha256.txt") 项通过。逐卷核账与反例回单一致。"
+            cat "$out/index.txt"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 取望天公开版香炉，核对 Linux x86_64 原包
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libedit2 libcurl4t64 libsqlite3-0 libgmp-dev pkg-config clang
+          mkdir -p "$WANGTIAN_ROOT/香炉成品"
+          cd "$WANGTIAN_ROOT/香炉成品"
+          curl --proto '=https' -fsSL --retry 3 --max-time 120 \
+            'https://raw.githubusercontent.com/rjialondon/WangTian/13f538de71ffca476afe7323000a19dd687cf5b9/%E9%A6%99%E7%82%89%E6%88%90%E5%93%81/%E9%A6%99%E7%82%89-linux-x86_64.tgz' \
+            -o 香炉-linux-x86_64.tgz
+          echo 'fb542ea7ebc37164a9ff81fc7961e9d27533d08bd9c70080c88fc6723b266cb8  香炉-linux-x86_64.tgz' | sha256sum -c -
+
+      - name: 道码实跑默认、旁通、横黍、竹音
+        run: |
+          echo '### 道码实跑' >> "$GITHUB_STEP_SUMMARY"
+          for id in 4 5 8 94; do
+            ./十二律吕dao/逐术复跑.sh "$id" | tee "$OUT/dao-$id.txt"
+            echo "- $(tail -n 2 "$OUT/dao-$id.txt" | head -n 1)" >> "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: 从源码运行 Python、Rust、C、C++ 四版
+        run: |
+          python3 -B 十二律吕py/十二律吕.py --术 夏籥 > "$OUT/python.txt"
+          (cd 十二律吕rust && CARGO_TARGET_DIR="$RUNNER_TEMP/target" cargo run --quiet --offline --locked -- --术 夏籥) > "$OUT/rust.txt"
+          make -s -C 十二律吕c CC=clang
+          (cd 十二律吕c && ./十二律吕 --术 夏籥) > "$OUT/c.txt"
+          clang++ -std=c++17 -O1 十二律吕cpp/*.cpp $(pkg-config --cflags --libs gmpxx) -o "$RUNNER_TEMP/cpp"
+          # C++ 版整书运行，现有回单含「待核」。同时锁定退出码和整份回单。
+          rc=0
+          "$RUNNER_TEMP/cpp" 文本底稿/乐律全书·律吕精义.md > "$OUT/cpp.txt" || rc=$?
+          echo "C++ 整书退出码 $rc"
+          test "$rc" = 1
+          (cd "$OUT" && echo '867fc23066111f45870952cbedba4e308e8f309d909fb1fe0ae61240dbb20ba6  cpp.txt' | sha256sum -c -)
+
+      - name: 五版逐律对读管长、三孔位置和孔径
+        run: |
+          cd "$OUT"
+          # 共用分数原值。仅略去重复的商余注，原回单保留。
+          sed -En '/^(对书|依例).* 倍管[0-9]+ 下中上 /{
+            s|（商[0-9]+余[0-9]+/[0-9]+）||g
+            s/^(对书|依例)/三孔籥 /
+            s/ 倍管/，据倍律书长 /
+            s/ 下中上 /，自下三界 /
+            s/ 孔径/，据刊内径折孔径 /
+            s/夏毫$/ 夏毫。/
+            p
+          }' dao-94.txt > dao.table
+          test "$(wc -l < dao.table)" -eq 12
+          for lang in python rust c cpp; do
+            grep -F '，据倍律书长' "$lang.txt" > "$lang.table"
+            diff -u dao.table "$lang.table"
+          done
+          echo '### 夏籥十二律，五版逐行相合' >> "$GITHUB_STEP_SUMMARY"
+          sed 's/^/    /' dao.table >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 二十卷 246 术，按入口去重后全表实跑
+        if: inputs.full
+        working-directory: 十二律吕dao
+        run: |
+          ./逐术复跑.sh --全表 | tee "$OUT/full.txt"
+          diff -u 验例/二十卷246全表回单.txt "$OUT/full.txt"
+          tail -n 1 "$OUT/full.txt" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 保留本次回单七天
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: receipts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/receipts/
+          retention-days: 7

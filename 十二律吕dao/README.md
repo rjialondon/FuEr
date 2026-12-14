@@ -129,7 +129,7 @@
 ./十二律吕dao/复验.sh
 ```
 
-启动器固定取望天 `香炉成品` 内登记为 `325bc164f561` 的原包，每次核整包 SHA-256 后在临时区解开并运行。望天与附耳默认并排放置。移动后可用 `WANGTIAN_ROOT` 指定望天项目目录。macOS arm64 已实跑，Linux 两包按望天的指纹登记，本轮仅在 Mac 验收。工具仍保存在望天。[望天公仓的成品说明](https://github.com/rjialondon/WangTian/blob/13f538de71ffca476afe7323000a19dd687cf5b9/香炉成品/说明.md)
+启动器固定取望天 `香炉成品` 内登记为 `325bc164f561` 的原包，每次核整包 SHA-256 后在临时区解开并运行。望天与附耳默认并排放置。移动后可用 `WANGTIAN_ROOT` 指定望天项目目录。macOS arm64 已在本机实跑，Linux x86_64 见[云端复跑记录](https://github.com/rjialondon/FuEr/actions/workflows/replay.yml)，Linux arm64 尚未复验。工具仍保存在望天。[望天公仓的成品说明](https://github.com/rjialondon/WangTian/blob/13f538de71ffca476afe7323000a19dd687cf5b9/香炉成品/说明.md)
 
 复跑退出码 0 为相合，1 为成功读成后发现差异，2 为缺读或运行未成。直接用香炉跑主卷时请传底稿路径，读取末行判词。复验使用 Perl 在临时区换字，核夏籥十一份场景的回单与退出码，覆盖原刊、六种有差、三种缺读和缺书。
 
