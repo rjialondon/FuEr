@@ -23,6 +23,7 @@ cut -f1,2 "$OUT/times.tsv" | diff -u "$OUT/order.tsv" -
 failed=0
 while IFS=$'\t' read -r row name; do
   receipt=$(awk -F '\t' -v n="$row" 'NR==n {print $3}' 验例/逐术核对.tsv)
+  [[ -s $receipt ]] || { echo "::error::入口 $row · $name 缺少仓内留样 $receipt"; exit 1; }
   raw="$OUT/entry-$row.txt"
   if [[ ! -s $raw ]] || ! sed '$d' "$raw" | sed '$d' | cmp -s "$receipt" -; then
     echo "::error::入口 $row · $name 的原始回单缺失或改变"

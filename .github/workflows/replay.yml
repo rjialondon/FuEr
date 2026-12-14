@@ -146,8 +146,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/
-            /十二律吕dao/验例/逐术核对.tsv
-            /十二律吕dao/验例/二十卷246全表回单.txt
+            /十二律吕dao/验例/
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
         with:
           pattern: part-*
