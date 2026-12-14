@@ -1,0 +1,19 @@
+# 本机封存件
+/封版/
+
+# 编译和运行产物
+/十二律吕c/十二律吕
+/十二律吕cpp/十二律吕
+/十二律吕rust/target/
+*.o
+*.out
+*.dSYM/
+__pycache__/
+*.py[cod]
+.venv/
+
+# 桌面与本机配置
+.DS_Store
+._*
+.env
+.env.*

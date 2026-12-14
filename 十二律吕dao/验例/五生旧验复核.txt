@@ -1,0 +1,12 @@
+望天公开版香炉 macos-arm64
+香炉包 SHA-256 f77b684e2fa6140f1bcd0bb189c970de727c11365967c8b5b5dac4f851fee5fe
+底稿 SHA-256 78c2b45cf40c4b6ef2ae13371cb411052cc7f420710720cd3d4d2367ed56a845
+./逐术复跑.sh 165
+文利 退 1（有差） 回单一致
+复跑 1 个入口，偏离留样 0 个
+./复跑.sh --文利举成
+合
+原单逐字相同，SHA-256 43cbbd31c3caddcaab0227d1fe24570e6c2035f7a2a3a5e0cf857586ec5c17f7
+./复跑.sh --文利辨位
+有差
+原单逐字相同，SHA-256 9b5800aef785fbb928dfc17e0712cbff4823ddb7b2e8c4138c670926e5168fac
