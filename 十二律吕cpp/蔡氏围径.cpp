@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 long 取整(文& 句, 文 尾) {
     文 字=读至(句,尾);

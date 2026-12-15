@@ -6,7 +6,7 @@
 #include <utility>
 #include <vector>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 struct 书行 { size_t 号; std::string 字; };
 
 // 长度标题和算句在底稿中有时同一行，有时另起一行。以字句分段，留行号供回查。

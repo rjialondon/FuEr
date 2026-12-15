@@ -1,7 +1,7 @@
 #pragma once
 #include "律表.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 哈佛本第五册 PDF 97—102，各页右半在先。组首「皆以某律起調畢曲」，
 // 同一题下并读左右两小栏的「某變……／而為……」。律名沿用通行字形。
 struct 五变底注 { 文 起毕; std::array<文,5> 注; };

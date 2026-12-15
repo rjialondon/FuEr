@@ -3,7 +3,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 int 取籥律(文& 句,bool 简称=false) {
     for (size_t i=0;i<律.size();++i) {

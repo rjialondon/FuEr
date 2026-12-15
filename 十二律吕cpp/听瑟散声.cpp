@@ -3,7 +3,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 int 取弦(文& 句,int 上限) {
     须读(句,"第");

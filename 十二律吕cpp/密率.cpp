@@ -1,6 +1,6 @@
 #include "密率.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 十二率文 读密率表(std::istream& 书,密率种 种) {
     auto 段=读表段(书,"新造密率二種","論曰：造率始於黃鍾");
     文 句=段.字;
@@ -37,8 +37,8 @@ namespace 附耳律表 {
 }
 }
 
-using 附耳律表::文;
-using 附耳律表::数;
+using 俯耳律表::文;
+using 俯耳律表::数;
 
 // 两张表都按千、百、十、个逐位写。组尾的占位圈有时跟在「萬」「億」之后。
 static long 读率四位组(文& 率,文 界,文 表名) {
@@ -65,7 +65,7 @@ static long 读率四位组(文& 率,文 界,文 表名) {
     return 组;
 }
 
-std::int64_t 附耳律表::读正律亿数(文 字) {
+std::int64_t 俯耳律表::读正律亿数(文 字) {
     if (字=="十億") return 1000000000;
     int 头=读数字(字);
     if (头<=0) throw std::runtime_error("亿率缺首位");

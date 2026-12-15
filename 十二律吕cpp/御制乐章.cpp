@@ -3,7 +3,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 int 歌字数(文 词) {
     int 数=0;

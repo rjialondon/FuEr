@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,3> 声区{"濁","中","清"};
 using 字表=std::array<std::array<int,5>,3>;

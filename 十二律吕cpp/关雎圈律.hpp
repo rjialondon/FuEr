@@ -1,7 +1,7 @@
 #pragma once
 #include "谱字.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 第六册26—106页题首圈律。依旋均推值分组回看全部960枚原印后录定。
 // 一行一章，依原图各自保留，避免复验时由同一移调函数生成两边。
 constexpr std::array<std::array<文,5>,12> 关雎影圈{{

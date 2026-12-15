@@ -1,7 +1,7 @@
 #pragma once
 #include "律表.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 藏经阁《礼记》投壶 L3468，《宋史》乐志 L54426–54476。原字照录。
 inline constexpr 文 投壶鼓谱="鼓：○□○○□□○□○○□。半：○□○□○○○□□○□○。魯鼓。○□○○○□□○□○○□□○□○○□□○。半：○□○○○□□○。薛鼓。取半以下為投壺禮，盡用之為射禮。";
 inline constexpr std::array<文,2> 宋舞三变{

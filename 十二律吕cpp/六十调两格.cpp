@@ -4,7 +4,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 均音表=std::array<std::array<bool,5>,12>;
 struct 引行 { 文 本律; std::array<文,5> 各宫; };

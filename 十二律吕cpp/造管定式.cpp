@@ -4,7 +4,7 @@
 #include <stdexcept>
 #include <vector>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr auto& 尺=造管尺;
 constexpr std::array<文,5> 单位{"尺","寸","分","厘","毫"};

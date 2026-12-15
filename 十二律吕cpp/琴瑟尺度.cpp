@@ -3,7 +3,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 std::int64_t 数至(文& 句,文 尾) {
     return 读率(读至(句,尾));

@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,7> 器名{"姑洗玉律","小呂玉律","西京銅望臬","金錯望臬","銅斛","古錢","建武銅尺"};
 constexpr std::array<文,7> 序字{"一","二","三","四","五","六","七"};

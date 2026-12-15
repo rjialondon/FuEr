@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 bool 核周鬴(std::istream& 书,const std::array<long,3>& 器率,long 龠黍) {
     auto 段=读表段(书,"△周鬴辨疑","○平衡第十三");
     文 句=段.字;

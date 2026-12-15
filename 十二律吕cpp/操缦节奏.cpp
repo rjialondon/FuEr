@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 struct 谱段 {
     std::string 词;

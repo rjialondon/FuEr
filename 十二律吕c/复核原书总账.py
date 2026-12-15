@@ -1233,7 +1233,7 @@ def 主():
     选 = 开关.parse_args()
     炉 = 选.成品.resolve()
     根 = 本处.parent
-    原账 = (根/"附耳·十二律吕总账.md").read_text()
+    原账 = (根/"俯耳·十二律吕总账.md").read_text()
     书 = 根/"文本底稿/乐律全书·律吕精义.md"
     @lru_cache(maxsize=None)
     def 跑(术):

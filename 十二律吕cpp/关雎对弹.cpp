@@ -1,7 +1,7 @@
 #include "术证.hpp"
 #include "关雎圈律.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 bool 核关雎(std::istream& 书,bool 列谱) {
     auto 段=读表段(书,"△正應和三字譜","凡《大雅》皆宮調曲");
     文 题=段.字;

@@ -1,6 +1,6 @@
 #include "术证.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 bool 卷首审度(std::istream& 书) {
     auto 首=读表段(书,"答曰：大泉之徑","所以與新法不同也");

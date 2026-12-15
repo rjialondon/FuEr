@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 int 弦号(文& 句) {
     须读(句,"第");

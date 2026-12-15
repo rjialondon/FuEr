@@ -4,7 +4,7 @@
 #include <map>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 黄钟正为零；同名倍律低十二律位，半律高十二律位。
 int 读律名(文& 句,bool 简写) {

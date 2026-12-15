@@ -2,7 +2,7 @@
 #include "管尺.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 所有度数先归为分，账上每次独立比较。分以下保留原算分母到最后。
 struct 量账 {

@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 bool 核四曲(std::istream& 书) {
     auto 段=读表段(书,"說宮角徵羽與七聲不合。如何？』曰：『此是降神之樂，如","△五音譜類仿對類之書作");

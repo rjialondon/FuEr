@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 bool 核诸鼓(std::istream& 书) {
     auto 段=读表段(书,"△諸鼓考證","臣謹按：周制，鼓之名有六");
     文 句=段.字;

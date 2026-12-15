@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 两张谱类范表的取字次序。次字遇尾字时，第三字还须避开首字。
 inline bool 谱类第三字可用(int 首,int 次,int 三,int 尾) {
     return 三!=次 && 三!=(次==尾?首:尾);

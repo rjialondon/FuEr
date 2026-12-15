@@ -1,4 +1,4 @@
-// 附耳首版按哈佛燕京本第五册 PDF 91–102 既录。组题、栏谱、变注各自独立取字。
+// 俯耳首版按哈佛燕京本第五册 PDF 91–102 既录。组题、栏谱、变注各自独立取字。
 pub(crate) type 组题 = (usize, &'static str, &'static str);
 pub(crate) type 谱栏<'a> = (&'a str, &'a str, &'a str);
 pub(crate) const 贯珠影题: [组题; 12] = [

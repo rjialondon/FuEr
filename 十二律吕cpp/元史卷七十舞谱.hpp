@@ -1,7 +1,7 @@
 #pragma once
 #include <string_view>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 藏经阁《元史》卷六十九，第31386至31392行。
 inline constexpr std::string_view 乾宁乐章=R"YUAN(降神奏乾寧之曲六成
 圜鐘宫三成

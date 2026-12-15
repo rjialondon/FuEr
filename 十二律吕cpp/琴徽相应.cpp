@@ -8,7 +8,7 @@
 #include <vector>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 struct 徽位 {
     long 号;

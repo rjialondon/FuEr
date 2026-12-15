@@ -3,7 +3,7 @@
 #include <iostream>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 整 = std::int64_t;
 constexpr int 除法=749;

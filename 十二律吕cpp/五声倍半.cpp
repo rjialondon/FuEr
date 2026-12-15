@@ -3,7 +3,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 两处「有」夹在十、百与个位之间。「一百八」的读法另用正文倍、半两句互证。
 long 读五声数(文 字,long 上限) {
     auto 位=字.find("有");

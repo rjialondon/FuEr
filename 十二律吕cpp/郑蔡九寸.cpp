@@ -5,7 +5,7 @@
 #include <numeric>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 整 = std::int64_t;
 constexpr std::array<文,6> 位名{"寸","分","厘","毫","絲","忽"};

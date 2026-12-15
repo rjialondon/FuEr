@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 struct 读算句 {
     文 余;

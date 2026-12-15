@@ -4,7 +4,7 @@
 #include <iostream>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,6> 位名{"寸","分","厘","毫","絲","忽"};
 constexpr std::array<文,12> 地支{"子","醜","寅","卯","辰","巳","午","未","申","酉","戌","亥"};

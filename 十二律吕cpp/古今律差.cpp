@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 黄钟正律记为 0。保留倍声的负律位，比较高低时不对十二取余。
 struct 律句 {

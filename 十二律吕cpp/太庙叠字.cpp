@@ -4,7 +4,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 哈佛本第八册 PDF 第52页，冷氏谱十二句。每个圈字紧邻所配歌字。
 // 「潢」照刊保留。与外五的律名集合相校时，只在取名这一层归入黄钟。

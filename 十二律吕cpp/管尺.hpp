@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 struct 尺数 {
     std::array<int,5> 位{};
     文 字;

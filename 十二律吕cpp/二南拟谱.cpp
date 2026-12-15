@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 struct 合乐例 { std::int64_t 章首通,朄,应,大; };
 合乐例 读合乐例(std::istream& 书) {

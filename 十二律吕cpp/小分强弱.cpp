@@ -3,7 +3,7 @@
 #include <iostream>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 int 读书毫(文& 句) {
     int 总=0;
     for (文 位 : {"寸","分","厘","毫"}) {

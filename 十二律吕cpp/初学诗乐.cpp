@@ -3,7 +3,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 struct 对读本 { 文 篇名,出处,词; };
 constexpr std::array<对读本,5> 对本{{

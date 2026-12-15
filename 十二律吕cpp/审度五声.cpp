@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 long 整至(文& 句, 文 尾) {
     return static_cast<long>(读率(读至(句,尾),1000));

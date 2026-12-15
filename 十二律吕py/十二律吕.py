@@ -1,4 +1,4 @@
-"""附耳 Python 主入口。"""
+"""俯耳 Python 主入口。"""
 import argparse
 import sys
 from pathlib import Path

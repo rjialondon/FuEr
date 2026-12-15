@@ -2,7 +2,7 @@
 #include <iostream>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 书面精度下的正根检验。对非负数，提高到整数次幂保持先后次序。
 数 次方(const 数& x, unsigned n) {

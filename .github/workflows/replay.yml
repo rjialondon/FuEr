@@ -1,5 +1,5 @@
-name: 附耳 · 十二律吕复跑
-run-name: 附耳 · ${{ inputs.full && '全表复跑' || inputs.item && '单术复跑' || '标准复跑' }} · ${{ github.ref_name }}
+name: 俯耳 · 十二律吕复跑
+run-name: 俯耳 · ${{ inputs.full && '全表复跑' || inputs.item && '单术复跑' || '标准复跑' }} · ${{ github.ref_name }}
 
 "on":
   workflow_dispatch:
@@ -46,7 +46,7 @@ jobs:
           ./验例/核账反例.sh | tee "$out/negative.txt"
           diff -u 验例/核账反例回单.txt "$out/negative.txt"
           {
-            echo "### 附耳 · $GITHUB_SHA"
+            echo "### 俯耳 · $GITHUB_SHA"
             echo "文件指纹 $(wc -l < "$out/sha256.txt") 项通过。逐卷核账与反例回单一致。"
             cat "$out/index.txt"
           } >> "$GITHUB_STEP_SUMMARY"

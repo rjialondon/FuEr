@@ -25,7 +25,7 @@ def 同移首音(文):
 
 
 def 主():
-    with tempfile.TemporaryDirectory(prefix="附耳影栏-") as d:
+    with tempfile.TemporaryDirectory(prefix="俯耳影栏-") as d:
         临=Path(d)
         for 件 in [*本处.glob("*.c"),*本处.glob("*.h"),本处/"Makefile"]:
             shutil.copyfile(件,临/件.name)

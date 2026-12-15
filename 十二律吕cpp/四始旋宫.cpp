@@ -4,7 +4,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 int 取数(文& 句,文 尾) { return static_cast<int>(读率(读至(句,尾),1000)); }
 int 字数(文 词) {

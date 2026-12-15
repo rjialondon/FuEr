@@ -9,7 +9,7 @@ struct 书长 { std::int64_t 纤; bool 还元; };
 书长 读书长(std::string_view 句);
 std::string 寸数(std::int64_t 纤);
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 using 文 = std::string_view;
 using 数 = mpq_class;
 

@@ -1,7 +1,7 @@
 #include "术证.hpp"
 #include <initializer_list>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 每条只在本段找依次出现的原句。失败指出哪条缺证，不把旁处同名词借来补。
 bool 核原说(std::istream& 书, 文 题, 文 起, 文 止, std::initializer_list<文> 依次) {

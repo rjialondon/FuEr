@@ -3,7 +3,7 @@
 #include <iostream>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 整 = std::int64_t;
 constexpr std::array<文,12> 辰{"子","醜","寅","卯","辰","巳","午","未","申","酉","戌","亥"};

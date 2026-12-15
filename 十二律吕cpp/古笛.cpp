@@ -2,7 +2,7 @@
 #include "书段.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 bool 核古笛(std::istream& 书,const 竹管实录& 管,size_t& 行) {
     auto 段=读表段(书,"《廣雅》曰「籥","則聲與籥不相合矣。");
     文 句=段.字; 行=段.行号(句);

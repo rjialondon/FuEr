@@ -6,7 +6,7 @@
 #include <algorithm>
 #include <iterator>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 藏经阁两本的字形、断行与「尺／寸」均照录。下文只为读表折合异体字和标点。
 constexpr 文 五代表=R"ZHU(十三弦宣聲長九寸張弦各如黃鍾之聲以第八

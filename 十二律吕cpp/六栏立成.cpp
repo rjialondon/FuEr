@@ -2,7 +2,7 @@
 #include <iostream>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 struct 栏 {
     size_t 列, 组;

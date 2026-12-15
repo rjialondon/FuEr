@@ -2,7 +2,7 @@
 #include "管尺.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,8> 单位{"寸","分","厘","毫","絲","忽","微","纖"};
 struct 黍尺 {

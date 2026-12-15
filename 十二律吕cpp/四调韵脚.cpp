@@ -2,7 +2,7 @@
 #include "谱字.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,7> 七字{"合","一","勾","尺","工","凡","四"};
 // 最后一项「四」是商音，仍须识得，才能报告原谱若出现的商字。

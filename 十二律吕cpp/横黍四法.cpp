@@ -3,7 +3,7 @@
 #include <stdexcept>
 #include <vector>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 整 = std::int64_t;
 constexpr 整 亿 = 100000000;

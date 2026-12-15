@@ -4,7 +4,7 @@
 #include <stdexcept>
 #include <vector>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 整 = std::int64_t;
 using 率表 = std::array<整,12>;

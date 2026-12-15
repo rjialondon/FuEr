@@ -1,7 +1,7 @@
 #pragma once
 #include "律表.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 struct 曲行 { 文 调题,上句,下句; };
 // 哈佛本第五册。每半页五个谱题，谱题右、左两列依次配上、下句。
 inline constexpr 曲行 贯珠全谱[12][5]{

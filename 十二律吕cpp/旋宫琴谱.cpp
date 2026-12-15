@@ -6,7 +6,7 @@
 #include <set>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 弦律=std::array<int,7>;
 using 各均=std::array<弦律,12>;

@@ -4,7 +4,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,3> 管栏{"通长","外径","内径"};
 

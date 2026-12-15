@@ -1,7 +1,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 每个可读刊值都有下界，上界可以是开端点。保留夹得最紧的两条出处。
 struct 共界 {

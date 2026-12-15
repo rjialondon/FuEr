@@ -4,7 +4,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,12> 通考律{"黄锺","大吕","太簇","夹锺","姑洗","仲吕","蕤宾","林锺","夷则","南吕","无射","应锺"};
 constexpr std::array<文,5> 引名{"縵角調","清商調","宮調","縵宮調","蕤賓調"};

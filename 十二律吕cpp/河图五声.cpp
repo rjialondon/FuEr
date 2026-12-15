@@ -5,7 +5,7 @@
 #include <iostream>
 #include <sstream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::int64_t 一寸亿数=100000000;
 

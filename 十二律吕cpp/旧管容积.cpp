@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 各管各用本尺。把书面末位当定值，检验整数部相容性。
 struct 管验 { 数 长,径; bool 积合; };

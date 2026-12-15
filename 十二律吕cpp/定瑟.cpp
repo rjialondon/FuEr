@@ -3,7 +3,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 七弦=std::array<int,7>;
 struct 瑟弦 { std::string 签, 短名; int 律位; };

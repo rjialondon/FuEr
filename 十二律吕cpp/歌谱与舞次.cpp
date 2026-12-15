@@ -5,7 +5,7 @@
 #include <vector>
 #include <tuple>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 bool 瑟指(std::istream& 书) {
     auto 原=读表段(书,"△瑟譜四字指法","關雎五章，章四句");

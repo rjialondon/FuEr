@@ -1,7 +1,7 @@
 #pragma once
 #include <array>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // Penttinen 等，JASA 120 (2006)，第 II 节。C2 D2 F2 G2 A2 C3 D3。
 // 一弦作零，只用相对半音。古书本身没给这里的现代音高基准。
 inline constexpr std::array<int,7> 今琴相对音区{0,2,5,7,9,12,14};

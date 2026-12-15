@@ -3,7 +3,7 @@
 #include "律准旁证.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 int 取数(文& 句, 文 尾) { return static_cast<int>(读率(读至(句,尾),1000)); }
 

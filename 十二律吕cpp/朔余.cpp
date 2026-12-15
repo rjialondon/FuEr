@@ -4,7 +4,7 @@
 #include <iostream>
 #include <limits>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 long 数至(文& 句,文 尾) {
     return static_cast<long>(读率(读至(句,尾),10000));

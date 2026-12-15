@@ -6,7 +6,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 谱=std::array<int,26>;
 

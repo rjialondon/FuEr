@@ -4,7 +4,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 enum 吹法 { 俯, 仰, 仰急 };
 constexpr std::array<文,3> 法名{"俯","仰","仰而急"};

@@ -3,7 +3,7 @@
 #include <iostream>
 #include <set>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 using 名列=std::vector<文>;
 constexpr std::array<文,4> 节名{"弦歌","笙奏","間歌","合樂"};

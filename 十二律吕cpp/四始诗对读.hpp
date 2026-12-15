@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <vector>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 取自藏经阁/房/太学/诗经.md。只去标点和章尾编号，保留字形，一行一章。
 struct 四始底本 { 文 诗, 部; int 调, 来源首行; std::vector<文> 章; };
 inline const std::array<四始底本,4> 四始各篇{{

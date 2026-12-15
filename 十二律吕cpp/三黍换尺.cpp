@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 // 中间律跟刊本比到纤；还到黄钟或半律时，整段长度须精确相等。
 bool 对书纤(const 数& 商, const 数& 书纤, bool 还元) {

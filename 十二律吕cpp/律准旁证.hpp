@@ -1,7 +1,7 @@
 #pragma once
 #include "律表.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 struct 律准柱 { int 弦,长分,律位; bool 清; };
 using 十二柱=std::array<律准柱,12>;
 int 柱长分(文 字);

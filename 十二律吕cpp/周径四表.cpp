@@ -6,7 +6,7 @@
 #include <stdexcept>
 #include <string>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 载数 录数(文 字, size_t 行, size_t 列) {
     载数 数词{行, std::string(字), {}};
     try { if (列 == 4) 数词.值 = 读幂(字);
@@ -182,7 +182,7 @@ bool 验面积表(std::istream& 书, const std::array<逐表,4>& 周径) {
 }
 
 bool 验四表(std::istream& 书, bool 连验幂表) {
-    using namespace 附耳律表;
+    using namespace 俯耳律表;
     std::array<逐表,4> 表{};
     size_t 列数 = 0;
     std::array<std::string,4> 黄钟起数{};

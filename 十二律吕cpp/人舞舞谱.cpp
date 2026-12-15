@@ -5,7 +5,7 @@
 #include <set>
 #include <vector>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 constexpr std::array<文,10> 十议{"舞學","舞人","舞名","舞器","舞佾","舞表","舞聲","舞容","舞衣","舞譜"};
 

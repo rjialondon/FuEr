@@ -2,7 +2,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 long 量数(文 字) {
     // 此段的「千黍」「千二百」省去千前的一。「兩龠」在数位上作二。

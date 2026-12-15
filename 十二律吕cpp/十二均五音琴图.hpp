@@ -1,7 +1,7 @@
 #pragma once
 #include "律表.hpp"
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 哈佛本第五册 PDF 7—9 页，每页右上、右下、左上、左下。
 // 图题两侧记张次、月建、均名；弦签从右往左依一至七弦录律名与五音。
 struct 五音琴图题 {

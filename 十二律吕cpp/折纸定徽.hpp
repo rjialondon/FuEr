@@ -3,7 +3,7 @@
 #include <initializer_list>
 #include <stdexcept>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 《乐律全书·论准徽与琴徽不同第十》。自岳山起，占全弦的长度。
 inline std::array<数,14> 取琴徽弦长() {
     std::array<数,14> 位{};

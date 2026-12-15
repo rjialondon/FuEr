@@ -2,7 +2,7 @@
 #include "书段.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 long 取数(文& 句,文 尾) { return 读率(读至(句,尾),100); }
 

@@ -3,7 +3,7 @@
 #include <algorithm>
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 namespace {
 
 constexpr std::array<文,3> 音区{"倍律","正律","半律"};

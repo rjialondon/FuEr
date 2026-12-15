@@ -3,7 +3,7 @@
 #include "律表.hpp"
 #include <iostream>
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 只在已经圈定的原文内找界，数词交给全书同一读法。
 inline 文 两界间(文 段, 文 起, 文 止) {
     读至(段, 起);

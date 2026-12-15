@@ -76,7 +76,7 @@ bool 核实积起句(文 句, std::string& 载积, std::string& 通长, 区间& 
     return 余相交;
 }
 
-namespace 附耳律表 {
+namespace 俯耳律表 {
 // 实积立成三组各十二律，每格十八位。正律、半律的千位印○，仍占一格。
 bool 核积立成(std::istream& 书, const 逐表& 实积, const 区间& 长除率, const 数& 首积方) {
     bool 在表 = false, 收表 = false;
