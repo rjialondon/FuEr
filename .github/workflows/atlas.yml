@@ -18,7 +18,6 @@ jobs:
         shell: bash
     env:
       LC_ALL: C.UTF-8
-      OUT: ${{ runner.temp }}/atlas
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -37,7 +36,9 @@ jobs:
 
       - name: 核对九件旁证和出处索引的指纹
         run: |
+          OUT="$RUNNER_TEMP/atlas"
           mkdir -p "$OUT"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
           sh 配属旁证/核原句.sh | tee "$OUT/指纹.txt"
 
       - name: 核对望天公开版香炉
