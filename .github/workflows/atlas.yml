@@ -1,0 +1,81 @@
+name: 俯耳 · 配属图谱复算
+run-name: 俯耳 · 配属图谱复算 · ${{ github.ref_name }}
+
+"on":
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  atlas:
+    name: 道码取证 · 十二均与琴图
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    env:
+      LC_ALL: C.UTF-8
+      OUT: ${{ runner.temp }}/atlas
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/核对香炉.sh
+            /十二律吕配属图谱/
+            !/十二律吕配属图谱/图/
+            /配属旁证/
+            /图解/纳音排位.dao
+            /十二律吕dao/*.dao
+            /文本底稿/乐律全书·律吕精义.md
+            /影本旁证/河图五方.txt
+            /影本旁证/哈佛本第五册/十二均琴图弦签.txt
+
+      - name: 核对九件旁证和出处索引的指纹
+        run: |
+          mkdir -p "$OUT"
+          sh 配属旁证/核原句.sh | tee "$OUT/指纹.txt"
+
+      - name: 核对望天公开版香炉
+        run: bash .github/核对香炉.sh
+
+      - name: 道码取证 · 39 行逐行对留样
+        run: |
+          sh 十二律吕配属图谱/复算.sh --摘读 > "$OUT/摘读.txt"
+          diff -u 十二律吕配属图谱/配属摘读.txt "$OUT/摘读.txt"
+
+      - name: 核十二均、六十格、八十四弦签 · 91 行逐行对图
+        run: |
+          sh 十二律吕配属图谱/复算.sh | tee "$OUT/复算.txt"
+          sh 十二律吕配属图谱/复算.sh --出数 > "$OUT/推演.txt"
+          awk -F '|' '
+            {n[$1]++}
+            END {
+              if (NR != 91 || n["声"] != 5 || n["月"] != 12 || n["中"] != 1 ||
+                  n["律"] != 12 || n["均"] != 60 || $0 != "合|12|60|84") exit 1
+            }
+          ' "$OUT/推演.txt"
+
+      - name: 从道码输出重排离线图谱 · 逐字节核对
+        run: |
+          sh 十二律吕配属图谱/复算.sh --排图 > "$OUT/图谱.html"
+          cmp 十二律吕配属图谱/图谱.html "$OUT/图谱.html"
+          {
+            echo '### 十二律吕配属图谱'
+            cat "$OUT/指纹.txt" "$OUT/复算.txt"
+            echo
+            echo '91 行配属数据已核对，重排的离线图谱与仓内图稿逐字节相同。'
+            echo '本次使用公仓摘录。回查七份完整底本须在存有藏经阁的本机另跑。'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 保存摘读、推演与离线图谱七天
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: atlas-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/atlas/
+          retention-days: 7
