@@ -14,12 +14,18 @@ case "${1:-}" in
 esac
 sh 配属旁证/核原句.sh >/dev/null
 if [ -z "${XL:-}" ]; then
-    ref=13f538de71ffca476afe7323000a19dd687cf5b9
-    root=${WANGTIAN_ROOT:-"$PWD/../望天"}
+    ref=d32a4dda431b01bc276ca2d2416ef39b2ca838d2
+    if [ -n "${WANGTIAN_ROOT:-}" ]; then
+        root=$WANGTIAN_ROOT
+    elif [ -d "$PWD/香炉成品" ]; then
+        root="$PWD"
+    else
+        root="$PWD/../望天"
+    fi
     case "$(uname -s)-$(uname -m)" in
-        Darwin-arm64) name=macos-arm64; hash=f77b684e2fa6140f1bcd0bb189c970de727c11365967c8b5b5dac4f851fee5fe ;;
-        Linux-x86_64) name=linux-x86_64; hash=fb542ea7ebc37164a9ff81fc7961e9d27533d08bd9c70080c88fc6723b266cb8 ;;
-        Linux-aarch64|Linux-arm64) name=linux-arm64; hash=421d534ce059aa5f17f04d92d875a9e09a398294dccc05f9aa882e9a6db3fcee ;;
+        Darwin-arm64) name=macos-arm64; hash=0fee888fd91724356ed1abe401119da040dad09a89469069cfacead6f4207d97 ;;
+        Linux-x86_64) name=linux-x86_64; hash=cfd95cf026bc7d4017fca3704b80f7d5270b4c87237763427ea1eb5a0d1afdf7 ;;
+        Linux-aarch64|Linux-arm64) name=linux-arm64; hash=5343b6c9a3050c6f93040b94f940920636388e1c123e694aa6c4bf1ce84a2ec5 ;;
         *) echo '请用 XL 指明香炉完整路径。' >&2; exit 2 ;;
     esac
     pack="香炉成品/香炉-$name.tgz"

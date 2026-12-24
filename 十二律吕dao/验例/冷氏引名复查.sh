@@ -2,11 +2,17 @@
 # 只跑两份道码，打印原退码。两边都交 48 才算通过。
 set -eu
 here=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
-root=${WANGTIAN_ROOT:-"$here/../../望天"}
+if [ -n "${WANGTIAN_ROOT:-}" ]; then
+    root=$WANGTIAN_ROOT
+elif [ -d "$here/../香炉成品" ]; then
+    root="$here/.."
+else
+    root="$here/../../望天"
+fi
 case "$(uname -s)-$(uname -m)" in
-    Darwin-arm64) platform=macos-arm64; digest=f77b684e2fa6140f1bcd0bb189c970de727c11365967c8b5b5dac4f851fee5fe ;;
-    Linux-x86_64) platform=linux-x86_64; digest=fb542ea7ebc37164a9ff81fc7961e9d27533d08bd9c70080c88fc6723b266cb8 ;;
-    Linux-aarch64|Linux-arm64) platform=linux-arm64; digest=421d534ce059aa5f17f04d92d875a9e09a398294dccc05f9aa882e9a6db3fcee ;;
+    Darwin-arm64) platform=macos-arm64; digest=0fee888fd91724356ed1abe401119da040dad09a89469069cfacead6f4207d97 ;;
+    Linux-x86_64) platform=linux-x86_64; digest=cfd95cf026bc7d4017fca3704b80f7d5270b4c87237763427ea1eb5a0d1afdf7 ;;
+    Linux-aarch64|Linux-arm64) platform=linux-arm64; digest=5343b6c9a3050c6f93040b94f940920636388e1c123e694aa6c4bf1ce84a2ec5 ;;
     *) echo '望天这一版没有此平台的香炉包' >&2; exit 2 ;;
 esac
 archive="$root/香炉成品/香炉-$platform.tgz"

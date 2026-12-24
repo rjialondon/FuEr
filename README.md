@@ -61,7 +61,7 @@
 
 ### 用道码算三孔
 
-香炉是运行道码的工具。从[望天公仓的香炉成品](https://github.com/rjialondon/WangTian/tree/13f538de71ffca476afe7323000a19dd687cf5b9/香炉成品)下载对应平台的 `.tgz` 包，保留原名，放到 `../望天/香炉成品/`。如果望天放在别处，将环境变量 `WANGTIAN_ROOT` 指向含有 `香炉成品` 的目录即可。
+香炉是运行道码的工具。从[望天公仓的香炉成品](https://github.com/rjialondon/WangTian/tree/d32a4dda431b01bc276ca2d2416ef39b2ca838d2/香炉成品)下载对应平台的 `.tgz` 包，保留原名，放到仓根的 `香炉成品/`（Git 已忽略）。也可放在相邻的 `../望天/香炉成品/`。显式指定的 `WANGTIAN_ROOT` 优先，其次查仓内目录，目录存在时缺包或验签不合就停。
 
 ```sh
 ./十二律吕dao/复跑.sh --分读
